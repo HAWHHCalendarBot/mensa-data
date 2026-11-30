@@ -1,22 +1,10 @@
 [
 	{
-		"Name": "rote Beete Gnocchi, Broccoli in einer Gorgonzola- Sahnesoße (Mi)",
-		"Category": "Pastabar",
-		"Date": "2026-11-30",
-		"Additives": {
-			"<strong>Mi</strong>": "Milch und Milcherzeugnisse (einschließlich Laktose)"
-		},
-		"PriceAttendant": 1.15,
-		"PriceGuest": 1.4,
-		"PriceStudent": 0.9
-	},
-	{
-		"Name": "Glacierte Pastinaken, Sellerie-Karotten Gemüse (Sl), Weiße Bohnen mediterraneo (Sw)",
+		"Name": "Röstkartoffeln,  Reis,  buntes Gemüse,  Pastinake- Sellerie- Karotte- Topinambur (Sl),  Fingermöhrchen",
 		"Category": "Gemüsebar",
 		"Date": "2026-11-30",
 		"Additives": {
-			"<strong>Sl</strong>": "Sellerie und Sellerieerzeugnisse",
-			"<strong>Sw</strong>": "Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)"
+			"<strong>Sl</strong>": "Sellerie und Sellerieerzeugnisse"
 		},
 		"PriceAttendant": 1.15,
 		"PriceGuest": 1.4,
@@ -25,10 +13,41 @@
 		"Vegan": true
 	},
 	{
-		"Name": "rote Beete Gnocchi, mit Sojagranulat, Lauch und Sojasahne (Sojaprotein) (So,Sl,Sw)",
+		"Name": "Pasta nach Wahl (GlW), Belugalinsenragout mit Tomaten (Sl,Sf)",
 		"Category": "Pastabar",
 		"Date": "2026-11-30",
 		"Additives": {
+			"<strong>GlW</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Weizen)",
+			"<strong>Sf</strong>": "Senf und Senferzeugnisse",
+			"<strong>Sl</strong>": "Sellerie und Sellerieerzeugnisse"
+		},
+		"PriceAttendant": 1.15,
+		"PriceGuest": 1.4,
+		"PriceStudent": 0.9,
+		"LactoseFree": true,
+		"Vegan": true
+	},
+	{
+		"Name": "Pasta nach Wahl (GlW), Vegane Lauchcremesoße (So,Sl,GlW)",
+		"Category": "Pastabar",
+		"Date": "2026-11-30",
+		"Additives": {
+			"<strong>GlW</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Weizen)",
+			"<strong>Sl</strong>": "Sellerie und Sellerieerzeugnisse",
+			"<strong>So</strong>": "Soja und Sojaerzeugnisse"
+		},
+		"PriceAttendant": 1.15,
+		"PriceGuest": 1.4,
+		"PriceStudent": 0.9,
+		"LactoseFree": true,
+		"Vegan": true
+	},
+	{
+		"Name": "Pasta nach Wahl (GlW), Curry-Gemüseragout (So,Sl,Sw)",
+		"Category": "Pastabar",
+		"Date": "2026-11-30",
+		"Additives": {
+			"<strong>GlW</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Weizen)",
 			"<strong>Sl</strong>": "Sellerie und Sellerieerzeugnisse",
 			"<strong>So</strong>": "Soja und Sojaerzeugnisse",
 			"<strong>Sw</strong>": "Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)"
@@ -40,11 +59,13 @@
 		"Vegan": true
 	},
 	{
-		"Name": "Mexikanischer Bohnentopf mit Kartoffeln (2,Sl)",
+		"Name": "Mexikanischer Bohnentopf mit Gemüse (2,Sl), Fladenbrot (Se,GlW)",
 		"Category": "Pottkieker",
 		"Date": "2026-11-30",
 		"Additives": {
 			"<strong>2</strong>": "Konservierungsstoff",
+			"<strong>GlW</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Weizen)",
+			"<strong>Se</strong>": "Sesamsamen und Sesamsamenerzeugnisse",
 			"<strong>Sl</strong>": "Sellerie und Sellerieerzeugnisse"
 		},
 		"PriceAttendant": 3.5,

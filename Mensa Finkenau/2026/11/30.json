@@ -1,16 +1,5 @@
 [
 	{
-		"Name": "Glacierte Pastinaken",
-		"Category": "Gemüsebar",
-		"Date": "2026-11-30",
-		"Additives": {},
-		"PriceAttendant": 1.15,
-		"PriceGuest": 1.4,
-		"PriceStudent": 0.9,
-		"LactoseFree": true,
-		"Vegan": true
-	},
-	{
 		"Name": "Penne (GlW), Broccoli in einer Gorgonzola- Sahnesoße (Mi)",
 		"Category": "Pastabar",
 		"Date": "2026-11-30",
@@ -21,6 +10,25 @@
 		"PriceAttendant": 1.15,
 		"PriceGuest": 1.4,
 		"PriceStudent": 0.9
+	},
+	{
+		"Name": "Spitzkohl, buntem Gemüse, Glacierte Pastinaken, Wirsing in Creme (So,Sl,GlW), Hausgemachter Gemüsebratling (Ei,Sl,Sw,GlW), Belugalinsen-Tomaten-Curry (1,Sl,Sf,Sw)",
+		"Category": "Gemüsebar",
+		"Date": "2026-11-30",
+		"Additives": {
+			"<strong>1</strong>": "Farbstoff",
+			"<strong>Ei</strong>": "Ei und Eierzeugnisse",
+			"<strong>GlW</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Weizen)",
+			"<strong>Sf</strong>": "Senf und Senferzeugnisse",
+			"<strong>Sl</strong>": "Sellerie und Sellerieerzeugnisse",
+			"<strong>So</strong>": "Soja und Sojaerzeugnisse",
+			"<strong>Sw</strong>": "Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)"
+		},
+		"PriceAttendant": 1.15,
+		"PriceGuest": 1.4,
+		"PriceStudent": 0.9,
+		"LactoseFree": true,
+		"Vegetarian": true
 	},
 	{
 		"Name": "Mexikanischer Bohnentopf mit Kartoffeln (2,Sl)",
