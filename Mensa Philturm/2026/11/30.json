@@ -11,17 +11,73 @@
 		"Vegan": true
 	},
 	{
-		"Name": "Pasta des Tages (GlW)",
+		"Name": "Pasta mit Brokkoli in Tomatensauce (Sl,GlW)",
 		"Category": "Pastabar",
 		"Date": "2026-11-30",
 		"Additives": {
-			"<strong>GlW</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Weizen)"
+			"<strong>GlW</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Weizen)",
+			"<strong>Sl</strong>": "Sellerie und Sellerieerzeugnisse"
 		},
 		"PriceAttendant": 1.15,
 		"PriceGuest": 1.4,
 		"PriceStudent": 0.9,
 		"LactoseFree": true,
 		"Vegan": true
+	},
+	{
+		"Name": "5 Stück Kürbis-Falafel",
+		"Category": "1 Stück gebackenes Seelachsfilet (Fi,GlW)",
+		"Date": "2026-11-30",
+		"Additives": {},
+		"PriceAttendant": 2.2,
+		"PriceGuest": 2.5,
+		"PriceStudent": 2.0,
+		"LactoseFree": true,
+		"Vegan": true
+	},
+	{
+		"Name": "1 Stück Milchschnitzel (Ei,Mi,GlW,GlH)",
+		"Category": "1 Stück gebackenes Seelachsfilet (Fi,GlW)",
+		"Date": "2026-11-30",
+		"Additives": {
+			"<strong>Ei</strong>": "Ei und Eierzeugnisse",
+			"<strong>GlH</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Hafer)",
+			"<strong>GlW</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Weizen)",
+			"<strong>Mi</strong>": "Milch und Milcherzeugnisse (einschließlich Laktose)"
+		},
+		"PriceAttendant": 2.2,
+		"PriceGuest": 2.5,
+		"PriceStudent": 2.0,
+		"Vegetarian": true
+	},
+	{
+		"Name": "1 Stück gebackenes Seelachsfilet (Fi,GlW)",
+		"Category": "1 Stück gebackenes Seelachsfilet (Fi,GlW)",
+		"Date": "2026-11-30",
+		"Additives": {
+			"<strong>Fi</strong>": "Fisch und Fischerzeugnisse",
+			"<strong>GlW</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Weizen)"
+		},
+		"PriceAttendant": 3.3,
+		"PriceGuest": 3.75,
+		"PriceStudent": 3.0,
+		"Fish": true,
+		"LactoseFree": true
+	},
+	{
+		"Name": "1 Stück Hähnchenbrust in japanischer Ponzu-Soße (2,So,GlW)",
+		"Category": "1 Stück gebackenes Seelachsfilet (Fi,GlW)",
+		"Date": "2026-11-30",
+		"Additives": {
+			"<strong>2</strong>": "Konservierungsstoff",
+			"<strong>GlW</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Weizen)",
+			"<strong>So</strong>": "Soja und Sojaerzeugnisse"
+		},
+		"PriceAttendant": 3.3,
+		"PriceGuest": 3.75,
+		"PriceStudent": 3.0,
+		"LactoseFree": true,
+		"Poultry": true
 	},
 	{
 		"Name": "Frisches Putensteak vom Grill mit Bulgur, orientalischen Karotten und Sesam-Joghurtdip (Mi,Sl,Se,GlW)",
