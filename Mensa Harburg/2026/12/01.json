@@ -1,25 +1,10 @@
 [
 	{
-		"Name": "Pennette (GlW), Tomatensoße mit Pastinaken und Thymian (Sw)",
-		"Category": "Pastabar",
-		"Date": "2026-12-01",
-		"Additives": {
-			"<strong>GlW</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Weizen)",
-			"<strong>Sw</strong>": "Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)"
-		},
-		"PriceAttendant": 1.15,
-		"PriceGuest": 1.4,
-		"PriceStudent": 0.9,
-		"LactoseFree": true,
-		"Vegan": true
-	},
-	{
-		"Name": "karamellisierte Schwarzwurzeln (1), gebratenem Wirsing, Mexikanisches Gemüse (Sl)",
+		"Name": "Broccoli,  Prinzessbohnen,  Erbsen-Karotten Gemüse (1)",
 		"Category": "Gemüsebar",
 		"Date": "2026-12-01",
 		"Additives": {
-			"<strong>1</strong>": "Farbstoff",
-			"<strong>Sl</strong>": "Sellerie und Sellerieerzeugnisse"
+			"<strong>1</strong>": "Farbstoff"
 		},
 		"PriceAttendant": 1.15,
 		"PriceGuest": 1.4,
@@ -28,14 +13,60 @@
 		"Vegan": true
 	},
 	{
-		"Name": "Pennette (GlW), Rindfleischstreifen in cremiger Paprikasoße mit Auberginen und Chili (Mi,Sl,Sw)",
+		"Name": "Pasta nach Wahl (GlW), Tomaten-Oliven-Ragout (6,Sw)",
+		"Category": "Pastabar",
+		"Date": "2026-12-01",
+		"Additives": {
+			"<strong>6</strong>": "Geschwärzt",
+			"<strong>GlW</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Weizen)",
+			"<strong>Sw</strong>": "Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)"
+		},
+		"PriceAttendant": 1.15,
+		"PriceGuest": 1.4,
+		"PriceStudent": 0.9,
+		"LactoseFree": true,
+		"Vegan": true
+	},
+	{
+		"Name": "Pasta nach Wahl (GlW), veganes Wurstgulasch Ungarische Art (So,Sl,GlW)",
 		"Category": "Pastabar",
 		"Date": "2026-12-01",
 		"Additives": {
 			"<strong>GlW</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Weizen)",
+			"<strong>Sl</strong>": "Sellerie und Sellerieerzeugnisse",
+			"<strong>So</strong>": "Soja und Sojaerzeugnisse"
+		},
+		"PriceAttendant": 1.15,
+		"PriceGuest": 1.4,
+		"PriceStudent": 0.9,
+		"LactoseFree": true,
+		"Vegan": true
+	},
+	{
+		"Name": "Nudeltaschen mit Kartoffel-Quarkfüllung und Wirsing (1,Ei,Mi,GlW)",
+		"Category": "Pastabar",
+		"Date": "2026-12-01",
+		"Additives": {
+			"<strong>1</strong>": "Farbstoff",
+			"<strong>Ei</strong>": "Ei und Eierzeugnisse",
+			"<strong>GlW</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Weizen)",
+			"<strong>Mi</strong>": "Milch und Milcherzeugnisse (einschließlich Laktose)"
+		},
+		"PriceAttendant": 1.15,
+		"PriceGuest": 1.4,
+		"PriceStudent": 0.9,
+		"Vegetarian": true
+	},
+	{
+		"Name": "Pasta nach Wahl (GlW), Rindfleischstreifen und Pilze in Sahnesoße (3,So,Mi,Sl,GlW)",
+		"Category": "Pastabar",
+		"Date": "2026-12-01",
+		"Additives": {
+			"<strong>3</strong>": "Antioxidationsmittel",
+			"<strong>GlW</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Weizen)",
 			"<strong>Mi</strong>": "Milch und Milcherzeugnisse (einschließlich Laktose)",
 			"<strong>Sl</strong>": "Sellerie und Sellerieerzeugnisse",
-			"<strong>Sw</strong>": "Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)"
+			"<strong>So</strong>": "Soja und Sojaerzeugnisse"
 		},
 		"PriceAttendant": 1.15,
 		"PriceGuest": 1.4,
@@ -74,7 +105,7 @@
 		"Vegetarian": true
 	},
 	{
-		"Name": "Schupfnudeln mit (Ei,GlW), Haselnuss Pesto (2,Ei,Mi,Sw,NHa), Spitzkohl",
+		"Name": "Schupfnudeln mit (Ei,GlW), Haselnuss Pesto (2,Ei,Mi,Sw,NHa), Spitzkohl (Mi)",
 		"Category": "CampusVital",
 		"Date": "2026-12-01",
 		"Additives": {
