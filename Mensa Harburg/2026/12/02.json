@@ -1,10 +1,20 @@
 [
 	{
-		"Name": "Madras Kürbis, Prinzessbohnen, Blumenkohl mit gebräunten Bröseln (1,GlW)",
+		"Name": "Madras Kürbis süß-sauer,  Glacierte Pastinaken,  Prinzessbohnen,  Blumenkohl mit gepickelten Zwiebeln,  Erbsen",
 		"Category": "Gemüsebar",
 		"Date": "2026-12-02",
+		"Additives": {},
+		"PriceAttendant": 1.15,
+		"PriceGuest": 1.4,
+		"PriceStudent": 0.9,
+		"LactoseFree": true,
+		"Vegan": true
+	},
+	{
+		"Name": "Schupfnudeln mit Wirsing (GlW)",
+		"Category": "Pastabar",
+		"Date": "2026-12-02",
 		"Additives": {
-			"<strong>1</strong>": "Farbstoff",
 			"<strong>GlW</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Weizen)"
 		},
 		"PriceAttendant": 1.15,
@@ -14,21 +24,7 @@
 		"Vegan": true
 	},
 	{
-		"Name": "Schupfnudeln (GlW), Tomatensoße mit dicken Bohnen und Hirtenkäse (Mi,Sw)",
-		"Category": "Pastabar",
-		"Date": "2026-12-02",
-		"Additives": {
-			"<strong>GlW</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Weizen)",
-			"<strong>Mi</strong>": "Milch und Milcherzeugnisse (einschließlich Laktose)",
-			"<strong>Sw</strong>": "Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)"
-		},
-		"PriceAttendant": 1.15,
-		"PriceGuest": 1.4,
-		"PriceStudent": 0.9,
-		"Vegetarian": true
-	},
-	{
-		"Name": "Schupfnudeln (GlW), Wurzelgemüse in Sojacreme mit Rosmarin (So,Sl,GlW)",
+		"Name": "Pasta nach Wahl (GlW), Süßkartoffel-Orangen-Curry (So,Sl,GlW)",
 		"Category": "Pastabar",
 		"Date": "2026-12-02",
 		"Additives": {
@@ -43,17 +39,31 @@
 		"Vegan": true
 	},
 	{
-		"Name": "Grünes Steckrübencurry mit Kokosmilch und grüne Erbsen (Sw), Reis",
+		"Name": "Pasta nach Wahl (GlW), Vegetarische Gorgonzola-Käseasauce (Mi,Sl,GlW)",
+		"Category": "Pastabar",
+		"Date": "2026-12-02",
+		"Additives": {
+			"<strong>GlW</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Weizen)",
+			"<strong>Mi</strong>": "Milch und Milcherzeugnisse (einschließlich Laktose)",
+			"<strong>Sl</strong>": "Sellerie und Sellerieerzeugnisse"
+		},
+		"PriceAttendant": 1.15,
+		"PriceGuest": 1.4,
+		"PriceStudent": 0.9
+	},
+	{
+		"Name": "Grünes Steckrübencurry mit Kokosmilch und grüne Erbsen (So,Mi,Sw), Reis",
 		"Category": "Pottkieker",
 		"Date": "2026-12-02",
 		"Additives": {
+			"<strong>Mi</strong>": "Milch und Milcherzeugnisse (einschließlich Laktose)",
+			"<strong>So</strong>": "Soja und Sojaerzeugnisse",
 			"<strong>Sw</strong>": "Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)"
 		},
 		"PriceAttendant": 3.5,
 		"PriceGuest": 4.8,
 		"PriceStudent": 2.2,
-		"LactoseFree": true,
-		"Vegan": true
+		"Vegetarian": true
 	},
 	{
 		"Name": "Grünkohl (Sl,Sf), Kochwurst (1,2,3,4,8,Sl,Sf), Röstkartoffeln",
@@ -75,13 +85,14 @@
 		"Pig": true
 	},
 	{
-		"Name": "Heute ist Schnitzeltag, Hähnchenbrust in Parmesanpanade (GlW), Pfeffersoße (3,Mi), Spicy Wedges",
+		"Name": "Heute ist Schnitzeltag, Paniertes Putenschnitzel (GlW), Rahmsoße mit Paprika (Mi,Sl), Pommes Frites (Sf)",
 		"Category": "CampusSpezial",
 		"Date": "2026-12-02",
 		"Additives": {
-			"<strong>3</strong>": "Antioxidationsmittel",
 			"<strong>GlW</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Weizen)",
-			"<strong>Mi</strong>": "Milch und Milcherzeugnisse (einschließlich Laktose)"
+			"<strong>Mi</strong>": "Milch und Milcherzeugnisse (einschließlich Laktose)",
+			"<strong>Sf</strong>": "Senf und Senferzeugnisse",
+			"<strong>Sl</strong>": "Sellerie und Sellerieerzeugnisse"
 		},
 		"PriceAttendant": 6.2,
 		"PriceGuest": 7.5,
