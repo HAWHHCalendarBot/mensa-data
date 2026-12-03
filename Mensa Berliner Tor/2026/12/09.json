@@ -47,7 +47,7 @@
 		"Vegan": true
 	},
 	{
-		"Name": "Tofu-Gemüse-Topf (So,Sl)",
+		"Name": "Gemüse-Topf mit Tofu (So,Sl)",
 		"Category": "Pottkieker",
 		"Date": "2026-12-09",
 		"Additives": {
@@ -74,21 +74,23 @@
 		"Vegetarian": true
 	},
 	{
-		"Name": "gebackener Hirtenkäse (Mi), Tomatenreis mit Edamame und Oliven (3,6,So,Sw), Tomaten-Gurken-Salsa (3,5,Sw), Rucola",
+		"Name": "Tofu-Noodle-Bowl Bangkok mit (2,So,Se,Sw,GlW)",
 		"Category": "CampusVital",
 		"Date": "2026-12-09",
 		"Additives": {
+			"<strong>2</strong>": "Konservierungsstoff",
 			"<strong>3</strong>": "Antioxidationsmittel",
-			"<strong>5</strong>": "Geschwefelt",
-			"<strong>6</strong>": "Geschwärzt",
-			"<strong>Mi</strong>": "Milch und Milcherzeugnisse (einschließlich Laktose)",
+			"<strong>GlW</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Weizen)",
+			"<strong>Se</strong>": "Sesamsamen und Sesamsamenerzeugnisse",
+			"<strong>Sl</strong>": "Sellerie und Sellerieerzeugnisse",
 			"<strong>So</strong>": "Soja und Sojaerzeugnisse",
 			"<strong>Sw</strong>": "Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)"
 		},
-		"PriceAttendant": 6.0,
-		"PriceGuest": 7.3,
-		"PriceStudent": 4.7,
-		"Vegetarian": true
+		"PriceAttendant": 5.85,
+		"PriceGuest": 7.15,
+		"PriceStudent": 4.55,
+		"LactoseFree": true,
+		"Vegan": true
 	},
 	{
 		"Name": "Unsere vegane \"ExtraVurst - CampusStyle\" (Sf), mit Curry-Spezial-Sauce (5,Sf,Sw), oder Curry-Delikant-Sauce, Pommes Frites (Sf)",
