@@ -1,6 +1,72 @@
 [
 	{
-		"Name": "Unsere vegane \"ExtraVurst - CampusStyle\" (Sf), mit Curry-Spezial-Sauce (5,Sf,Sw), oder Curry-Delikant-Sauce, Pommes Frites (Sf)",
+		"Name": "Spaghetti (GlW)",
+		"Category": "Pastabar",
+		"Date": "2026-12-14",
+		"Additives": {
+			"<strong>GlW</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Weizen)",
+			"<strong>Sl</strong>": "Sellerie und Sellerieerzeugnisse",
+			"<strong>So</strong>": "Soja und Sojaerzeugnisse",
+			"<strong>Sw</strong>": "Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)"
+		},
+		"PriceAttendant": 1.15,
+		"PriceGuest": 1.4,
+		"PriceStudent": 0.9,
+		"LactoseFree": true,
+		"Vegan": true
+	},
+	{
+		"Name": "gebratenem Wirsing",
+		"Category": "Gemüsebar",
+		"Date": "2026-12-14",
+		"Additives": {
+			"<strong>1</strong>": "Farbstoff",
+			"<strong>GlW</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Weizen)",
+			"<strong>Sl</strong>": "Sellerie und Sellerieerzeugnisse",
+			"<strong>Sw</strong>": "Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)"
+		},
+		"PriceAttendant": 1.15,
+		"PriceGuest": 1.4,
+		"PriceStudent": 0.9,
+		"LactoseFree": true,
+		"Vegan": true
+	},
+	{
+		"Name": "Spaghetti (Ei,Mi,GlW)",
+		"Category": "Pastabar",
+		"Date": "2026-12-14",
+		"Additives": {
+			"<strong>3</strong>": "Antioxidationsmittel",
+			"<strong>5</strong>": "Geschwefelt",
+			"<strong>Ei</strong>": "Ei und Eierzeugnisse",
+			"<strong>GlG</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Gerste)",
+			"<strong>GlW</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Weizen)",
+			"<strong>Mi</strong>": "Milch und Milcherzeugnisse (einschließlich Laktose)",
+			"<strong>Sw</strong>": "Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)"
+		},
+		"PriceAttendant": 1.15,
+		"PriceGuest": 1.4,
+		"PriceStudent": 0.9,
+		"Vegetarian": true
+	},
+	{
+		"Name": "Bohnen-Lauch-Curry mit Brech- Bohnen, Edamame Bohnen und Lauch (So,Sl,Sf,Sw)",
+		"Category": "Pottkieker",
+		"Date": "2026-12-14",
+		"Additives": {
+			"<strong>Sf</strong>": "Senf und Senferzeugnisse",
+			"<strong>Sl</strong>": "Sellerie und Sellerieerzeugnisse",
+			"<strong>So</strong>": "Soja und Sojaerzeugnisse",
+			"<strong>Sw</strong>": "Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)"
+		},
+		"PriceAttendant": 3.5,
+		"PriceGuest": 4.8,
+		"PriceStudent": 2.2,
+		"LactoseFree": true,
+		"Vegan": true
+	},
+	{
+		"Name": "Unsere vegane \"ExtraVurst - CampusStyle\" (Sf)",
 		"Category": "CampusKlassiker",
 		"Date": "2026-12-14",
 		"Additives": {
@@ -15,7 +81,7 @@
 		"Vegan": true
 	},
 	{
-		"Name": "Unsere \"ExtraWurst - CampusStyle\" (8,Sl,Sf), mit Curry-Spezial-Sauce (5,Sf,Sw), oder Curry-Delikant-Sauce, Pommes Frites (Sf)",
+		"Name": "Unsere \"ExtraWurst - CampusStyle\" (8,Sl,Sf)",
 		"Category": "CampusKlassiker",
 		"Date": "2026-12-14",
 		"Additives": {
@@ -30,5 +96,35 @@
 		"PriceStudent": 4.9,
 		"LactoseFree": true,
 		"Pig": true
+	},
+	{
+		"Name": "Vegane Maultaschen (GlW)",
+		"Category": "CampusVital",
+		"Date": "2026-12-14",
+		"Additives": {
+			"<strong>GlW</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Weizen)",
+			"<strong>Sl</strong>": "Sellerie und Sellerieerzeugnisse",
+			"<strong>Sw</strong>": "Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)"
+		},
+		"PriceAttendant": 6.6,
+		"PriceGuest": 7.9,
+		"PriceStudent": 5.3,
+		"LactoseFree": true,
+		"Vegan": true
+	},
+	{
+		"Name": "Dreierlei Kartoffelgnocchi mit gebratenen Champignons, Sojajghurt und Rucola (So,Sw,GlW)",
+		"Category": "CampusSpezial",
+		"Date": "2026-12-14",
+		"Additives": {
+			"<strong>GlW</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Weizen)",
+			"<strong>So</strong>": "Soja und Sojaerzeugnisse",
+			"<strong>Sw</strong>": "Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)"
+		},
+		"PriceAttendant": 7.1,
+		"PriceGuest": 8.4,
+		"PriceStudent": 5.8,
+		"LactoseFree": true,
+		"Vegan": true
 	}
 ]
