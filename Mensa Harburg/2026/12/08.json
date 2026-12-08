@@ -1,13 +1,33 @@
 [
 	{
-		"Name": "Apfelrotkohl (3,5,Sw), Cajun Gemüse (Sl,Sw), Karotten Bohnengemüse",
+		"Name": "Broccoli,  Karotten Pastinakenmix",
 		"Category": "Gemüsebar",
 		"Date": "2026-12-08",
+		"Additives": {},
+		"PriceAttendant": 1.15,
+		"PriceGuest": 1.4,
+		"PriceStudent": 0.9,
+		"LactoseFree": true,
+		"Vegan": true
+	},
+	{
+		"Name": "Röstiecken",
+		"Category": "Pastabar",
+		"Date": "2026-12-08",
+		"Additives": {},
+		"PriceAttendant": 1.15,
+		"PriceGuest": 1.4,
+		"PriceStudent": 0.9,
+		"LactoseFree": true,
+		"Vegan": true
+	},
+	{
+		"Name": "Kurkuma Zartweizen (Sl,GlW)",
+		"Category": "Pastabar",
+		"Date": "2026-12-08",
 		"Additives": {
-			"<strong>3</strong>": "Antioxidationsmittel",
-			"<strong>5</strong>": "Geschwefelt",
-			"<strong>Sl</strong>": "Sellerie und Sellerieerzeugnisse",
-			"<strong>Sw</strong>": "Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)"
+			"<strong>GlW</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Weizen)",
+			"<strong>Sl</strong>": "Sellerie und Sellerieerzeugnisse"
 		},
 		"PriceAttendant": 1.15,
 		"PriceGuest": 1.4,
@@ -16,14 +36,28 @@
 		"Vegan": true
 	},
 	{
-		"Name": "Mi Nudeln (GlW), Spinat-Erdnusssoße (2,En,So,Sl,Sw,GlW,NMa)",
+		"Name": "Pasta Pesto mit Haselnüssen und Rucola (Mi,Sw,GlW,NHa)",
 		"Category": "Pastabar",
 		"Date": "2026-12-08",
 		"Additives": {
-			"<strong>2</strong>": "Konservierungsstoff",
-			"<strong>En</strong>": "Erdnüsse und Erdnusserzeugnisse",
 			"<strong>GlW</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Weizen)",
-			"<strong>NMa</strong>": "Schalenfrüchte (Mandel)/-erzeugnisse",
+			"<strong>Mi</strong>": "Milch und Milcherzeugnisse (einschließlich Laktose)",
+			"<strong>NHa</strong>": "Schalenfrüchte (Haselnüsse)/-erzeugnisse",
+			"<strong>Sw</strong>": "Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)"
+		},
+		"PriceAttendant": 1.15,
+		"PriceGuest": 1.4,
+		"PriceStudent": 0.9,
+		"Vegetarian": true
+	},
+	{
+		"Name": "Pasta nach Wahl (GlW), Vegane Cajunpfanne mit Sonnenblumenhack (1,So,Sl,Sf,Sw,GlW)",
+		"Category": "Pastabar",
+		"Date": "2026-12-08",
+		"Additives": {
+			"<strong>1</strong>": "Farbstoff",
+			"<strong>GlW</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Weizen)",
+			"<strong>Sf</strong>": "Senf und Senferzeugnisse",
 			"<strong>Sl</strong>": "Sellerie und Sellerieerzeugnisse",
 			"<strong>So</strong>": "Soja und Sojaerzeugnisse",
 			"<strong>Sw</strong>": "Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)"
@@ -35,7 +69,7 @@
 		"Vegan": true
 	},
 	{
-		"Name": "Spätzle (Ei,GlW),  Schinken- Käsesoße mit Thymian (2,3,8,Ei,Mi,Sl,Sw)",
+		"Name": "Pasta nach Wahl (GlW),  Schinken- Käsesoße mit Oregano (2,3,8,Ei,Mi,Sl,Sw)",
 		"Category": "Pastabar",
 		"Date": "2026-12-08",
 		"Additives": {
@@ -54,10 +88,14 @@
 		"Pig": true
 	},
 	{
-		"Name": "Blumenkohl Korma, Reis",
+		"Name": "Türkische Linsensuppe mit Pfannkuchenchips (Sf,Sw,GlW)",
 		"Category": "Pottkieker",
 		"Date": "2026-12-08",
-		"Additives": {},
+		"Additives": {
+			"<strong>GlW</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Weizen)",
+			"<strong>Sf</strong>": "Senf und Senferzeugnisse",
+			"<strong>Sw</strong>": "Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)"
+		},
 		"PriceAttendant": 3.5,
 		"PriceGuest": 4.8,
 		"PriceStudent": 2.2,
@@ -81,23 +119,23 @@
 		"Pig": true
 	},
 	{
-		"Name": "Rote Beete Gnocchi mit Grillgemüse (1,3,5,Sw)",
+		"Name": "Rote Beete Gnocchi mit Grillgemüse (1,3,5,Sw), Kräuter-Dip (Mi)",
 		"Category": "CampusVital",
 		"Date": "2026-12-08",
 		"Additives": {
 			"<strong>1</strong>": "Farbstoff",
 			"<strong>3</strong>": "Antioxidationsmittel",
 			"<strong>5</strong>": "Geschwefelt",
+			"<strong>Mi</strong>": "Milch und Milcherzeugnisse (einschließlich Laktose)",
 			"<strong>Sw</strong>": "Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)"
 		},
 		"PriceAttendant": 6.1,
 		"PriceGuest": 7.4,
 		"PriceStudent": 4.8,
-		"LactoseFree": true,
-		"Vegan": true
+		"Vegetarian": true
 	},
 	{
-		"Name": "Schnitzeltag Aktion, Hähnchenbrust im Knuspermantel (GlW), Currysoße (Mi,Sf,GlW,GlG), Gemüsereis",
+		"Name": "Schnitzeltag Aktion, Hähnchenbrust im Knuspermantel (GlW), Currysoße (Mi,Sf,GlW,GlG), Kartoffelspalten",
 		"Category": "CampusSpezial",
 		"Date": "2026-12-08",
 		"Additives": {
