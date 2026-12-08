@@ -11,21 +11,22 @@
 		"Vegan": true
 	},
 	{
-		"Name": "Pasta des Tages (GlW)",
+		"Name": "Pasta mit Broccoli in Gorgonzolasahne Sauce (Mi,Sl,GlW,GlG)",
 		"Category": "Pastabar",
 		"Date": "2026-12-08",
 		"Additives": {
-			"<strong>GlW</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Weizen)"
+			"<strong>GlG</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Gerste)",
+			"<strong>GlW</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Weizen)",
+			"<strong>Mi</strong>": "Milch und Milcherzeugnisse (einschließlich Laktose)",
+			"<strong>Sl</strong>": "Sellerie und Sellerieerzeugnisse"
 		},
 		"PriceAttendant": 1.15,
 		"PriceGuest": 1.4,
-		"PriceStudent": 0.9,
-		"LactoseFree": true,
-		"Vegan": true
+		"PriceStudent": 0.9
 	},
 	{
 		"Name": "1 Stück veganes Knusperschnitzel (GlW)",
-		"Category": "7 Stück vegane Köttbullar in Soße (So,Sl,GlW,GlG)",
+		"Category": "1 Stück veganes Knusperschnitzel (GlW)",
 		"Date": "2026-12-08",
 		"Additives": {
 			"<strong>GlW</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Weizen)"
@@ -38,7 +39,7 @@
 	},
 	{
 		"Name": "1 Stück Hähnchenkeule in Limetten-Knoblauch-Marinade (3,Sw)",
-		"Category": "7 Stück vegane Köttbullar in Soße (So,Sl,GlW,GlG)",
+		"Category": "1 Stück veganes Knusperschnitzel (GlW)",
 		"Date": "2026-12-08",
 		"Additives": {
 			"<strong>3</strong>": "Antioxidationsmittel",
@@ -52,7 +53,7 @@
 	},
 	{
 		"Name": "7 Stück vegane Köttbullar in Soße (So,Sl,GlW,GlG)",
-		"Category": "7 Stück vegane Köttbullar in Soße (So,Sl,GlW,GlG)",
+		"Category": "1 Stück veganes Knusperschnitzel (GlW)",
 		"Date": "2026-12-08",
 		"Additives": {
 			"<strong>GlG</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Gerste)",
@@ -67,17 +68,18 @@
 		"Vegan": true
 	},
 	{
-		"Name": "6 Stück Hähnchen Crossies (GlW)",
-		"Category": "7 Stück vegane Köttbullar in Soße (So,Sl,GlW,GlG)",
+		"Name": "1 Stück gebratenes Seelachsfilet (Fi,GlW)",
+		"Category": "1 Stück veganes Knusperschnitzel (GlW)",
 		"Date": "2026-12-08",
 		"Additives": {
+			"<strong>Fi</strong>": "Fisch und Fischerzeugnisse",
 			"<strong>GlW</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Weizen)"
 		},
-		"PriceAttendant": 3.85,
-		"PriceGuest": 4.4,
-		"PriceStudent": 3.5,
-		"LactoseFree": true,
-		"Poultry": true
+		"PriceAttendant": 4.4,
+		"PriceGuest": 5.0,
+		"PriceStudent": 4.0,
+		"Fish": true,
+		"LactoseFree": true
 	},
 	{
 		"Name": "Vegetarischer Döner - Burger mit Gurken,Tomaten und Krautsalat, würzigem Dill-Dip und Röstzwiebeln (3,Mi,Sw,GlW), Pommes Frites",

@@ -1,6 +1,21 @@
 [
 	{
-		"Name": "Spätzle (Ei,GlW),  Schinken- Käsesoße mit Thymian (2,3,8,Ei,Mi,Sl,Sw)",
+		"Name": "Blumenkohl, Orientalisches Kichererbsengemüse (2,5,Sw), Gemüsemix Eskorial, Mediterrane Kartoffel Gemüsepfanne (Sw), Spitzkohl",
+		"Category": "Gemüsebar",
+		"Date": "2026-12-08",
+		"Additives": {
+			"<strong>2</strong>": "Konservierungsstoff",
+			"<strong>5</strong>": "Geschwefelt",
+			"<strong>Sw</strong>": "Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)"
+		},
+		"PriceAttendant": 1.15,
+		"PriceGuest": 1.4,
+		"PriceStudent": 0.9,
+		"LactoseFree": true,
+		"Vegan": true
+	},
+	{
+		"Name": "Spätzle (Ei,Mi,GlW),  Schinken- Käsesoße mit Thymian (2,3,8,Ei,Mi,Sl,Sw)",
 		"Category": "Pastabar",
 		"Date": "2026-12-08",
 		"Additives": {
@@ -19,10 +34,13 @@
 		"Pig": true
 	},
 	{
-		"Name": "Blumenkohl Korma, Reis",
+		"Name": "Blumenkohl Korma (So,Sl), Reis",
 		"Category": "Pottkieker",
 		"Date": "2026-12-08",
-		"Additives": {},
+		"Additives": {
+			"<strong>Sl</strong>": "Sellerie und Sellerieerzeugnisse",
+			"<strong>So</strong>": "Soja und Sojaerzeugnisse"
+		},
 		"PriceAttendant": 3.5,
 		"PriceGuest": 4.8,
 		"PriceStudent": 2.2,
@@ -30,7 +48,7 @@
 		"Vegan": true
 	},
 	{
-		"Name": "Vegane Hackbällchen (Soja- und Weizenprotein) mit Sesam-Knoblauch-Glaze (2,So,Se,Sw,GlW,GlG), Grüne Bohnen mit Sesam und Sojasoße (1,2,So,Se,GlW), Basmatireis",
+		"Name": "Vegane Hackbällchen (Soja- und Weizenprotein) mit Sesam-Knoblauch-Glaze (2,So,Se,Sw,GlW,GlG), Grüne Bohnen mit Sesam und Sojasoße (1,2,So,Se,GlW), Bratreis mit Gemüse (2,So,Se,Sw,GlW)",
 		"Category": "CampusWorld",
 		"Date": "2026-12-08",
 		"Additives": {
@@ -49,7 +67,7 @@
 		"Vegan": true
 	},
 	{
-		"Name": "Grünkohl (Sl,Sf), vegane Kochwurst (Erbsenprotein), Röstkartoffeln",
+		"Name": "Grünkohl (Sl,Sf), vegane Kochwurst (Erbsenprotein), Salzkartoffeln",
 		"Category": "CampusKlassiker",
 		"Date": "2026-12-08",
 		"Additives": {
@@ -63,7 +81,7 @@
 		"Vegan": true
 	},
 	{
-		"Name": "Grünkohl (Sl,Sf), Kasseler Nackenbraten (2,3), Röstkartoffeln",
+		"Name": "Grünkohl (Sl,Sf), Kasseler Nackenbraten (2,3), Salzkartoffeln",
 		"Category": "CampusKlassiker",
 		"Date": "2026-12-08",
 		"Additives": {
