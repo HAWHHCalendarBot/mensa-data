@@ -1,6 +1,22 @@
 [
 	{
-		"Name": "Vollkorn Fusilli (GlW), Kürbis- Sojacreme mit Rosmarin (3,So,Sl,Sw)",
+		"Name": "Pasta Hähnchenstreifen in Tomaten-Gemüse Creme (3,8,Mi,Sl,Sw)",
+		"Category": "Pastabar",
+		"Date": "2026-12-15",
+		"Additives": {
+			"<strong>3</strong>": "Antioxidationsmittel",
+			"<strong>8</strong>": "Phosphat",
+			"<strong>Mi</strong>": "Milch und Milcherzeugnisse (einschließlich Laktose)",
+			"<strong>Sl</strong>": "Sellerie und Sellerieerzeugnisse",
+			"<strong>Sw</strong>": "Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)"
+		},
+		"PriceAttendant": 1.15,
+		"PriceGuest": 1.4,
+		"PriceStudent": 0.9,
+		"Poultry": true
+	},
+	{
+		"Name": "Pasta Kürbis- Sojacreme mit Rosmarin (3,So,Sl,Sw,GlW)",
 		"Category": "Pastabar",
 		"Date": "2026-12-15",
 		"Additives": {
@@ -15,23 +31,6 @@
 		"PriceStudent": 0.9,
 		"LactoseFree": true,
 		"Vegan": true
-	},
-	{
-		"Name": "Vollkorn Fusilli (GlW), Hähnchenstreifen in Tomaten-Gemüse Creme (3,8,Mi,Sl,Sw)",
-		"Category": "Pastabar",
-		"Date": "2026-12-15",
-		"Additives": {
-			"<strong>3</strong>": "Antioxidationsmittel",
-			"<strong>8</strong>": "Phosphat",
-			"<strong>GlW</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Weizen)",
-			"<strong>Mi</strong>": "Milch und Milcherzeugnisse (einschließlich Laktose)",
-			"<strong>Sl</strong>": "Sellerie und Sellerieerzeugnisse",
-			"<strong>Sw</strong>": "Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)"
-		},
-		"PriceAttendant": 1.15,
-		"PriceGuest": 1.4,
-		"PriceStudent": 0.9,
-		"Poultry": true
 	},
 	{
 		"Name": "Steckrüben-Möhren Gemüse (1), Rosenkohl in Creme (1,So,Sl,GlW), Grüne und gelbe Zucchini mit Oliven und Cherrytomate (6), Apfelrotkohl (3,5,Sw), Macairekartoffeln (GlW)",
@@ -91,18 +90,5 @@
 		"PriceStudent": 3.6,
 		"LactoseFree": true,
 		"Vegetarian": true
-	},
-	{
-		"Name": "Paniertes Schweineschnitzel (GlW), Bratkartoffeln, Gurkensalat, Zitrone",
-		"Category": "CampusKlassiker",
-		"Date": "2026-12-15",
-		"Additives": {
-			"<strong>GlW</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Weizen)"
-		},
-		"PriceAttendant": 6.2,
-		"PriceGuest": 7.5,
-		"PriceStudent": 4.9,
-		"LactoseFree": true,
-		"Pig": true
 	}
 ]
