@@ -1,19 +1,6 @@
 [
 	{
-		"Name": "Blechkartoffeln (Sw)",
-		"Category": "Pastabar",
-		"Date": "2026-12-10",
-		"Additives": {
-			"<strong>Sw</strong>": "Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)"
-		},
-		"PriceAttendant": 1.15,
-		"PriceGuest": 1.4,
-		"PriceStudent": 0.9,
-		"LactoseFree": true,
-		"Vegan": true
-	},
-	{
-		"Name": "Eliche (GlW)",
+		"Name": "Fusilli (GlW)",
 		"Category": "Pastabar",
 		"Date": "2026-12-10",
 		"Additives": {
@@ -26,41 +13,26 @@
 		"Vegan": true
 	},
 	{
-		"Name": "Rinderhackfleisch in einer Paprika- Sahnesoße (Mi,Sl)",
+		"Name": "Paprikarahmsoße (Mi,GlW,GlG)",
 		"Category": "Pastabar",
 		"Date": "2026-12-10",
 		"Additives": {
-			"<strong>Mi</strong>": "Milch und Milcherzeugnisse (einschließlich Laktose)",
-			"<strong>Sl</strong>": "Sellerie und Sellerieerzeugnisse"
+			"<strong>GlG</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Gerste)",
+			"<strong>GlW</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Weizen)",
+			"<strong>Mi</strong>": "Milch und Milcherzeugnisse (einschließlich Laktose)"
 		},
 		"PriceAttendant": 1.15,
 		"PriceGuest": 1.4,
 		"PriceStudent": 0.9,
-		"Beef": true
+		"Vegetarian": true
 	},
 	{
-		"Name": "Bohnencreme mit Rosmarin und getrockneten Tomaten (2,5,Sw)",
+		"Name": "Tomatenreis mit Edamame und Oliven (3,6,So,Sw)",
 		"Category": "Pastabar",
 		"Date": "2026-12-10",
 		"Additives": {
-			"<strong>2</strong>": "Konservierungsstoff",
-			"<strong>5</strong>": "Geschwefelt",
-			"<strong>Sw</strong>": "Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)"
-		},
-		"PriceAttendant": 1.15,
-		"PriceGuest": 1.4,
-		"PriceStudent": 0.9,
-		"LactoseFree": true,
-		"Vegan": true
-	},
-	{
-		"Name": "Balsamico Linsen (1,5,So,Sf,Sw), Steckrüben-Möhren Gemüse (1), gerösteter Blumenkohl (Sw), Prinzessbohnen, Porreegemüse",
-		"Category": "Gemüsebar",
-		"Date": "2026-12-10",
-		"Additives": {
-			"<strong>1</strong>": "Farbstoff",
-			"<strong>5</strong>": "Geschwefelt",
-			"<strong>Sf</strong>": "Senf und Senferzeugnisse",
+			"<strong>3</strong>": "Antioxidationsmittel",
+			"<strong>6</strong>": "Geschwärzt",
 			"<strong>So</strong>": "Soja und Sojaerzeugnisse",
 			"<strong>Sw</strong>": "Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)"
 		},
@@ -69,6 +41,22 @@
 		"PriceStudent": 0.9,
 		"LactoseFree": true,
 		"Vegan": true
+	},
+	{
+		"Name": "Rindfleischstreifen und Pilze in Sahnesoße (3,Mi,Sl,GlW,GlG)",
+		"Category": "Pastabar",
+		"Date": "2026-12-10",
+		"Additives": {
+			"<strong>3</strong>": "Antioxidationsmittel",
+			"<strong>GlG</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Gerste)",
+			"<strong>GlW</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Weizen)",
+			"<strong>Mi</strong>": "Milch und Milcherzeugnisse (einschließlich Laktose)",
+			"<strong>Sl</strong>": "Sellerie und Sellerieerzeugnisse"
+		},
+		"PriceAttendant": 1.15,
+		"PriceGuest": 1.4,
+		"PriceStudent": 0.9,
+		"Beef": true
 	},
 	{
 		"Name": "Indisches Buttercurry mit Hähnchenstreifen und crispy Chicken (3,8,Mi,Sw,GlW), Kurkumareis, verschiedene Extras (2,Mi,Se,Sw,GlW), verschiede Soßen und Dips (2,3,4,Ei,En,So,Sf,Se,GlW)",

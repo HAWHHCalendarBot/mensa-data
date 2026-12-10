@@ -11,21 +11,23 @@
 		"Vegan": true
 	},
 	{
-		"Name": "Pasta des Tages (GlW)",
+		"Name": "Pasta mit Austernpilzen,Champignons und Shiitake Pilze in Rahm (Mi,Sl,GlW,GlG)",
 		"Category": "Pastabar",
 		"Date": "2026-12-10",
 		"Additives": {
-			"<strong>GlW</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Weizen)"
+			"<strong>GlG</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Gerste)",
+			"<strong>GlW</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Weizen)",
+			"<strong>Mi</strong>": "Milch und Milcherzeugnisse (einschließlich Laktose)",
+			"<strong>Sl</strong>": "Sellerie und Sellerieerzeugnisse"
 		},
 		"PriceAttendant": 1.15,
 		"PriceGuest": 1.4,
 		"PriceStudent": 0.9,
-		"LactoseFree": true,
-		"Vegan": true
+		"Vegetarian": true
 	},
 	{
 		"Name": "1 Stück Goudaschnitzel (1,Ei,Mi,GlW,GlH)",
-		"Category": "7 Stück Schwedische Köttbullar mit Rahmsoße (Ei,Mi,Sl,GlW)",
+		"Category": "1 Stück Hähnchenbrust mit Kokossoße (2,So,Se,GlW)",
 		"Date": "2026-12-10",
 		"Additives": {
 			"<strong>1</strong>": "Farbstoff",
@@ -40,8 +42,24 @@
 		"Vegetarian": true
 	},
 	{
+		"Name": "1 Stück Hähnchenbrust mit Kokossoße (2,So,Se,GlW)",
+		"Category": "1 Stück Hähnchenbrust mit Kokossoße (2,So,Se,GlW)",
+		"Date": "2026-12-10",
+		"Additives": {
+			"<strong>2</strong>": "Konservierungsstoff",
+			"<strong>GlW</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Weizen)",
+			"<strong>Se</strong>": "Sesamsamen und Sesamsamenerzeugnisse",
+			"<strong>So</strong>": "Soja und Sojaerzeugnisse"
+		},
+		"PriceAttendant": 2.75,
+		"PriceGuest": 3.15,
+		"PriceStudent": 2.5,
+		"LactoseFree": true,
+		"Poultry": true
+	},
+	{
 		"Name": "1 Stück Hähnchen-Knusperschnitzel (GlW)",
-		"Category": "7 Stück Schwedische Köttbullar mit Rahmsoße (Ei,Mi,Sl,GlW)",
+		"Category": "1 Stück Hähnchenbrust mit Kokossoße (2,So,Se,GlW)",
 		"Date": "2026-12-10",
 		"Additives": {
 			"<strong>GlW</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Weizen)"
@@ -54,7 +72,7 @@
 	},
 	{
 		"Name": "1 Stück vegane \"ExtraVurst - CampusStyle\" (Sf), mit Curry-Delikant-Sauce",
-		"Category": "7 Stück Schwedische Köttbullar mit Rahmsoße (Ei,Mi,Sl,GlW)",
+		"Category": "1 Stück Hähnchenbrust mit Kokossoße (2,So,Se,GlW)",
 		"Date": "2026-12-10",
 		"Additives": {
 			"<strong>Sf</strong>": "Senf und Senferzeugnisse"
@@ -64,22 +82,6 @@
 		"PriceStudent": 3.0,
 		"LactoseFree": true,
 		"Vegan": true
-	},
-	{
-		"Name": "7 Stück Schwedische Köttbullar mit Rahmsoße (Ei,Mi,Sl,GlW)",
-		"Category": "7 Stück Schwedische Köttbullar mit Rahmsoße (Ei,Mi,Sl,GlW)",
-		"Date": "2026-12-10",
-		"Additives": {
-			"<strong>Ei</strong>": "Ei und Eierzeugnisse",
-			"<strong>GlW</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Weizen)",
-			"<strong>Mi</strong>": "Milch und Milcherzeugnisse (einschließlich Laktose)",
-			"<strong>Sl</strong>": "Sellerie und Sellerieerzeugnisse"
-		},
-		"PriceAttendant": 3.3,
-		"PriceGuest": 3.75,
-		"PriceStudent": 3.0,
-		"Beef": true,
-		"Pig": true
 	},
 	{
 		"Name": "gebackener Panko - Tofu (2,So,GlW), Sprossengemüse (2,So,Se,GlW), Spicy Pepper Sauce (2,Ei,Mi), Basmatireis",
