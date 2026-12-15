@@ -1,11 +1,10 @@
 [
 	{
-		"Name": "Steckrüben-Möhren Gemüse (1), Grüne und gelbe Zucchini mit Oliven und Cherrytomate (6)",
+		"Name": "Broccoli,  Reis,  Rosenkohl (1),  Zucchini",
 		"Category": "Gemüsebar",
 		"Date": "2026-12-15",
 		"Additives": {
-			"<strong>1</strong>": "Farbstoff",
-			"<strong>6</strong>": "Geschwärzt"
+			"<strong>1</strong>": "Farbstoff"
 		},
 		"PriceAttendant": 1.15,
 		"PriceGuest": 1.4,
@@ -14,11 +13,52 @@
 		"Vegan": true
 	},
 	{
-		"Name": "Vollkorn Fusilli (GlW), Kürbis- Sojacreme mit Rosmarin (3,So,Sl,Sw)",
+		"Name": "Pasta nach Wahl (GlW), Putenragout mit Paprika (Sl,GlW)",
 		"Category": "Pastabar",
 		"Date": "2026-12-15",
 		"Additives": {
-			"<strong>3</strong>": "Antioxidationsmittel",
+			"<strong>GlW</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Weizen)",
+			"<strong>Sl</strong>": "Sellerie und Sellerieerzeugnisse"
+		},
+		"PriceAttendant": 1.15,
+		"PriceGuest": 1.4,
+		"PriceStudent": 0.9,
+		"LactoseFree": true,
+		"Poultry": true
+	},
+	{
+		"Name": "Pasta nach Wahl (GlW), Sugo mit Rinderhackfleisch und Bohnen (Sl,Sw)",
+		"Category": "Pastabar",
+		"Date": "2026-12-15",
+		"Additives": {
+			"<strong>GlW</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Weizen)",
+			"<strong>Sl</strong>": "Sellerie und Sellerieerzeugnisse",
+			"<strong>Sw</strong>": "Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)"
+		},
+		"PriceAttendant": 1.15,
+		"PriceGuest": 1.4,
+		"PriceStudent": 0.9,
+		"Beef": true,
+		"LactoseFree": true
+	},
+	{
+		"Name": "Pasta nach Wahl (GlW), Vegetarische Gorgonzola-Käsesauce (Mi,Sl,GlW)",
+		"Category": "Pastabar",
+		"Date": "2026-12-15",
+		"Additives": {
+			"<strong>GlW</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Weizen)",
+			"<strong>Mi</strong>": "Milch und Milcherzeugnisse (einschließlich Laktose)",
+			"<strong>Sl</strong>": "Sellerie und Sellerieerzeugnisse"
+		},
+		"PriceAttendant": 1.15,
+		"PriceGuest": 1.4,
+		"PriceStudent": 0.9
+	},
+	{
+		"Name": "Pasta nach Wahl (GlW), Veganes Kartoffelgemüse mit Soja (So,Sl,Sw)",
+		"Category": "Gemüsebar",
+		"Date": "2026-12-15",
+		"Additives": {
 			"<strong>GlW</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Weizen)",
 			"<strong>Sl</strong>": "Sellerie und Sellerieerzeugnisse",
 			"<strong>So</strong>": "Soja und Sojaerzeugnisse",
@@ -31,24 +71,7 @@
 		"Vegan": true
 	},
 	{
-		"Name": "Vollkorn Fusilli (GlW), Hähnchenstreifen in Tomaten-Gemüse Creme (3,8,Mi,Sl,Sw)",
-		"Category": "Pastabar",
-		"Date": "2026-12-15",
-		"Additives": {
-			"<strong>3</strong>": "Antioxidationsmittel",
-			"<strong>8</strong>": "Phosphat",
-			"<strong>GlW</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Weizen)",
-			"<strong>Mi</strong>": "Milch und Milcherzeugnisse (einschließlich Laktose)",
-			"<strong>Sl</strong>": "Sellerie und Sellerieerzeugnisse",
-			"<strong>Sw</strong>": "Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)"
-		},
-		"PriceAttendant": 1.15,
-		"PriceGuest": 1.4,
-		"PriceStudent": 0.9,
-		"Poultry": true
-	},
-	{
-		"Name": "Möhren-Tajine mit Soja-Joghurt (So,Sl,Sw)",
+		"Name": "Möhren-Tajine mit Kichererbsen (So,Sl,Sw)",
 		"Category": "Pottkieker",
 		"Date": "2026-12-15",
 		"Additives": {
@@ -84,7 +107,7 @@
 		"Vegan": true
 	},
 	{
-		"Name": "Hähnchenbrust in Parmesanpanade (Mi,GlW), scharfe Tomatensoße (Sw), Pommes Frites (Sf)",
+		"Name": "Hähnchenbrust in Parmesanpanade (Mi,GlW), scharfe Tomaten-Gemüsesoße (Sw), Pommes Frites (Sf)",
 		"Category": "CampusSpezial",
 		"Date": "2026-12-15",
 		"Additives": {
@@ -99,7 +122,7 @@
 		"Poultry": true
 	},
 	{
-		"Name": "Dreierlei Kartoffelgnocchi mit gebratenen Champignons, Soja-Skyr und Rucola (3,So,Sw,GlW)",
+		"Name": "Dreierlei Kartoffelgnocchi mit gebratenen Champignons, Sojajoghurt und Rucola (3,So,Sw,GlW)",
 		"Category": "CampusSpezial",
 		"Date": "2026-12-15",
 		"Additives": {
