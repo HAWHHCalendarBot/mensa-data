@@ -1,9 +1,10 @@
 [
 	{
-		"Name": "Strozzapreti (GlW), Räuchertofu in Kräuter- Cremesoße (So,Sl)",
+		"Name": "Pasta (GlW), Räuchertofu und vegane Hackbällchen in Kräuter- Cremesoße (So,Sl,GlW,GlG)",
 		"Category": "Pastabar",
 		"Date": "2026-12-17",
 		"Additives": {
+			"<strong>GlG</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Gerste)",
 			"<strong>GlW</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Weizen)",
 			"<strong>Sl</strong>": "Sellerie und Sellerieerzeugnisse",
 			"<strong>So</strong>": "Soja und Sojaerzeugnisse"
@@ -15,7 +16,7 @@
 		"Vegan": true
 	},
 	{
-		"Name": "Macairekartoffeln (GlW), Rahmwirsing (Mi,Sl,GlW), Linsengemüse (3,5,Sl,Sw)",
+		"Name": "Macairekartoffeln (GlW), Vegane Maultaschen gebraten (GlW), Rahmwirsing (Mi,Sl,GlW), Linsengemüse (3,5,Sl,Sw)",
 		"Category": "Gemüsebar",
 		"Date": "2026-12-17",
 		"Additives": {
@@ -32,11 +33,29 @@
 		"Vegetarian": true
 	},
 	{
-		"Name": "One Pot Kichererbse mit Tomate (Sw), pikantes Möhrengemüse (Sl)",
+		"Name": "Macairekartoffeln (GlW), Vegane Maultaschen gebraten (GlW), Rahmwirsing (Mi,Sl,GlW), Linsengemüse (3,5,Sl,Sw)",
+		"Category": "Gemüsebar",
+		"Date": "2026-12-17",
+		"Additives": {
+			"<strong>3</strong>": "Antioxidationsmittel",
+			"<strong>5</strong>": "Geschwefelt",
+			"<strong>GlW</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Weizen)",
+			"<strong>Mi</strong>": "Milch und Milcherzeugnisse (einschließlich Laktose)",
+			"<strong>Sl</strong>": "Sellerie und Sellerieerzeugnisse",
+			"<strong>Sw</strong>": "Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)"
+		},
+		"PriceAttendant": 1.15,
+		"PriceGuest": 1.4,
+		"PriceStudent": 0.9,
+		"Vegetarian": true
+	},
+	{
+		"Name": "Eintopf mit Möhre und Kichererbsen (So,Sl,Sw)",
 		"Category": "Pottkieker",
 		"Date": "2026-12-17",
 		"Additives": {
 			"<strong>Sl</strong>": "Sellerie und Sellerieerzeugnisse",
+			"<strong>So</strong>": "Soja und Sojaerzeugnisse",
 			"<strong>Sw</strong>": "Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)"
 		},
 		"PriceAttendant": 3.5,
@@ -46,13 +65,14 @@
 		"Vegan": true
 	},
 	{
-		"Name": "Grüne Gemüsepfanne mit Erdnusssoße (2,En,So,Sw,GlW), Vollkornreis",
+		"Name": "Grüne Gemüsepfanne mit Erdnusssoße (2,En,So,Sl,Sw,GlW), Vollkornreis",
 		"Category": "CampusVital",
 		"Date": "2026-12-17",
 		"Additives": {
 			"<strong>2</strong>": "Konservierungsstoff",
 			"<strong>En</strong>": "Erdnüsse und Erdnusserzeugnisse",
 			"<strong>GlW</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Weizen)",
+			"<strong>Sl</strong>": "Sellerie und Sellerieerzeugnisse",
 			"<strong>So</strong>": "Soja und Sojaerzeugnisse",
 			"<strong>Sw</strong>": "Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)"
 		},
@@ -63,16 +83,19 @@
 		"Vegan": true
 	},
 	{
-		"Name": "Hähnchen Oberkeulensteak, Schmortomaten-Soße, Bohnen- Kartoffelstampf (Mi,Sw), Frühlingslauch",
+		"Name": "Hähnchen Oberkeulensteak |, Schmortomaten-Soße (2,Sl,Sw), Kartoffelstampf (Mi,Sw), Frühlingslauch",
 		"Category": "CampusSpezial",
 		"Date": "2026-12-17",
 		"Additives": {
+			"<strong>2</strong>": "Konservierungsstoff",
 			"<strong>Mi</strong>": "Milch und Milcherzeugnisse (einschließlich Laktose)",
+			"<strong>Sl</strong>": "Sellerie und Sellerieerzeugnisse",
 			"<strong>Sw</strong>": "Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)"
 		},
 		"PriceAttendant": 6.1,
 		"PriceGuest": 7.4,
 		"PriceStudent": 4.8,
+		"Alcohol": true,
 		"Poultry": true
 	}
 ]

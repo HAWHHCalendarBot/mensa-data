@@ -55,20 +55,6 @@
 		"Vegetarian": true
 	},
 	{
-		"Name": "Pasta nach Wahl (GlW), Käsesoße mit Kartoffeln und Schnittbohnen (Mi,Sl,GlW,GlG)",
-		"Category": "Pastabar",
-		"Date": "2026-12-17",
-		"Additives": {
-			"<strong>GlG</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Gerste)",
-			"<strong>GlW</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Weizen)",
-			"<strong>Mi</strong>": "Milch und Milcherzeugnisse (einschließlich Laktose)",
-			"<strong>Sl</strong>": "Sellerie und Sellerieerzeugnisse"
-		},
-		"PriceAttendant": 1.15,
-		"PriceGuest": 1.4,
-		"PriceStudent": 0.9
-	},
-	{
 		"Name": "Pasta nach Wahl (GlW), Vegane Sojastreifen in Sojacreme Asia Style (2,So,Sl)",
 		"Category": "Pastabar",
 		"Date": "2026-12-17",
@@ -83,6 +69,23 @@
 		"PriceStudent": 0.9,
 		"LactoseFree": true,
 		"Vegan": true
+	},
+	{
+		"Name": "Pasta nach Wahl (GlW), Käsesoße mit Kartoffeln und Schnittbohnen und Speck (2,3,Mi,Sl,GlW,GlG)",
+		"Category": "Pastabar",
+		"Date": "2026-12-17",
+		"Additives": {
+			"<strong>2</strong>": "Konservierungsstoff",
+			"<strong>3</strong>": "Antioxidationsmittel",
+			"<strong>GlG</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Gerste)",
+			"<strong>GlW</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Weizen)",
+			"<strong>Mi</strong>": "Milch und Milcherzeugnisse (einschließlich Laktose)",
+			"<strong>Sl</strong>": "Sellerie und Sellerieerzeugnisse"
+		},
+		"PriceAttendant": 1.15,
+		"PriceGuest": 1.4,
+		"PriceStudent": 0.9,
+		"Pig": true
 	},
 	{
 		"Name": "Asiatisches Gemüsecurry (So,Sl,Sw), Basmatireis",
