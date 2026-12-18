@@ -1,22 +1,30 @@
 [
 	{
-		"Name": "Broccoli",
+		"Name": "Karotten (1), Kartoffelgratin Broccoli (Ei,Mi), hausgemachtes Kartoffelpüree mit Käse (Mi), gebratene Champignons (Sw), Basmatireis",
 		"Category": "Gemüsebar",
 		"Date": "2026-12-18",
-		"Additives": {},
+		"Additives": {
+			"<strong>1</strong>": "Farbstoff",
+			"<strong>Ei</strong>": "Ei und Eierzeugnisse",
+			"<strong>Mi</strong>": "Milch und Milcherzeugnisse (einschließlich Laktose)",
+			"<strong>Sw</strong>": "Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)"
+		},
 		"PriceAttendant": 1.15,
 		"PriceGuest": 1.4,
 		"PriceStudent": 0.9,
-		"LactoseFree": true,
-		"Vegan": true
+		"Vegetarian": true
 	},
 	{
-		"Name": "Pennette (GlW), Linsen in pikanter Tomatensoße (Sl,Sw)",
+		"Name": "Gnocchi (GlW), Spinat-Erdnusssoße (2,En,So,Sl,Sw,GlW,NMa)",
 		"Category": "Pastabar",
 		"Date": "2026-12-18",
 		"Additives": {
+			"<strong>2</strong>": "Konservierungsstoff",
+			"<strong>En</strong>": "Erdnüsse und Erdnusserzeugnisse",
 			"<strong>GlW</strong>": "glutenhaltiges Getreide und daraus hergestellte Erzeugnisse (Weizen)",
+			"<strong>NMa</strong>": "Schalenfrüchte (Mandel)/-erzeugnisse",
 			"<strong>Sl</strong>": "Sellerie und Sellerieerzeugnisse",
+			"<strong>So</strong>": "Soja und Sojaerzeugnisse",
 			"<strong>Sw</strong>": "Schwefeldioxid und Sulfite (Konzentration über 10mg/kg oder 10mg/l)"
 		},
 		"PriceAttendant": 1.15,
